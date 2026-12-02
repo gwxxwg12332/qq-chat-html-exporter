@@ -16,7 +16,9 @@
 
 ## 下载
 
-到 [Releases](../../releases) 下载 `QQ聊天记录导出工具.exe`（约 25MB），无需安装。
+直接下载 [QQ-Chat-HTML-Exporter.exe（约 25MB）](https://github.com/gwxxwg12332/qq-chat-html-exporter/releases/download/v1.0.0/QQ-Chat-HTML-Exporter.exe)，无需安装；也可到 [Releases](../../releases) 页面查看。
+
+> 杀毒软件偶尔会误报（程序需要读取 QQ 进程内存来提取密钥，行为类似内存扫描工具）。这是正常现象，本工具不联网、不上传、不收集信息，源码完全公开可自行编译。
 
 ## 使用方法
 
