@@ -1,0 +1,20 @@
+# 隐私：绝不提交任何真实聊天记录 / 密钥 / 数据库
+*.html
+*.db
+*.db-wal
+*.db-shm
+_key.txt
+*.bak
+
+# Python 构建产物
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+
+# 临时文件
+_*log
+_*.bin
+_*.txt
+!使用说明.txt
