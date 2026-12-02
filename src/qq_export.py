@@ -1089,6 +1089,9 @@ body{margin:0;font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-syste
 .brand{padding:16px 20px 12px;border-bottom:1px solid var(--line)}
 .brand h1{font-size:18px;margin:0 0 5px;font-weight:700;letter-spacing:.5px}
 .brand p{font-size:12px;color:var(--muted);margin:0}
+.brand p.sponsor{font-size:11px;margin-top:6px;color:#9aa7b4}
+.brand p.sponsor a{color:var(--blue);text-decoration:none}
+.brand p.sponsor a:hover{text-decoration:underline}
 .filters{padding:10px 14px 8px;border-bottom:1px solid var(--line)}
 input.search,input.date{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;font-size:12px;outline:none;background:#fafbfd;color:var(--text);font-family:inherit}
 input.search:focus,input.date:focus{border-color:var(--blue);background:#fff}
@@ -1163,7 +1166,7 @@ input.search:focus,input.date:focus{border-color:var(--blue);background:#fff}
 <script type="application/json" id="payload-media">__MEDIA__</script>
 <div class="app" id="app">
   <aside class="sidebar">
-    <div class="brand"><h1>QQ 聊天记录归档</h1><p id="summary"></p></div>
+    <div class="brand"><h1>QQ 聊天记录归档</h1><p id="summary"></p><p class="sponsor">本工具由 <a href="https://afdian.com/a/wagesperks" target="_blank" rel="noopener">爱发电 · wagesperks</a> 提供，喜欢请支持作者</p></div>
     <div class="filters">
       <input class="search" id="filter" placeholder="搜索会话名称…">
       <div class="seg"><button data-k="all" class="on">全部</button><button data-k="group">群聊</button><button data-k="c2c">私聊</button></div>
@@ -1396,6 +1399,7 @@ def select_scope(convs):
 def main():
     say('=' * 56)
     say(' QQ 聊天记录导出工具  (本地处理，不联网、不上传)')
+    say(' 支持作者：https://afdian.com/a/wagesperks')
     say('=' * 56)
     say()
 
@@ -1496,6 +1500,7 @@ def main():
 
         say()
         say('全部完成。可以把生成的 HTML 发给别人，用浏览器直接打开。')
+        say('如果本工具有帮到你，欢迎支持作者：https://afdian.com/a/wagesperks')
         ask('按回车退出…')
         return 0
     except Exception as e:
