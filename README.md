@@ -69,6 +69,14 @@ pyinstaller --onefile --noconfirm --clean --name "QQ聊天记录导出工具" ^
 - 密钥仅在本机内存中临时提取，用完即弃；不联网、不上传、不写入文件。
 - 本项目与腾讯无关。
 
+## 支持作者
+
+如果这个工具帮到了你，欢迎请作者喝杯咖啡：
+
+<a href="https://afdian.com/a/wagesperks"><img src="https://img.shields.io/badge/爱发电-支持作者-ff6699" alt="爱发电 · wagesperks"></a>
+
+或访问 https://afdian.com/a/wagesperks
+
 ## 许可
 
 MIT
