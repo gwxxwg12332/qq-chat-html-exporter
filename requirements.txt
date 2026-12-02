@@ -1,0 +1,4 @@
+numpy
+pycryptodome
+sqlcipher3
+pyinstaller
